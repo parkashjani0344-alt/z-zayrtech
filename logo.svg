@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <rect width="36" height="36" y="2" rx="8" fill="#14181F"/>
+  <path d="M9 12H27L13 28H27" stroke="#D97742" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#14181F" letter-spacing="-0.5">Zayr<tspan fill="#D97742">Tech</tspan></text>
+</svg>
